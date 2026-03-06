@@ -1,0 +1,5 @@
+{
+  "name": "Smart Emergency Response Platform",
+  "description": "A centralized emergency coordination system for smart cities to manage accidents, fires, and disasters with real-time allocation and analytics.",
+  "requestFramePermissions": ["geolocation"]
+}
